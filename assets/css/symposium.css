@@ -105,9 +105,9 @@
 .sy-prog .what { font-size: 16px; }
 .sy-prog .minor .what { color: var(--ink-2); font-size: 15px; }
 .sy-prog > li.session { padding: 14px 0 16px; border-bottom-color: var(--rule); }
-.sy-sess h3.sy-srow { margin: 0 0 8px; font-size: 16px; font-weight: 700; line-height: 1.5; letter-spacing: .02em; }
+.sy-sess h3.sy-srow { margin: 0 0 8px; font-size: 17px; font-weight: 700; line-height: 1.5; letter-spacing: .02em; }
 .sy-sess h3.sy-srow span[lang="en"] { margin-right: 12px; }
-.sy-rowname { font-weight: 700; }
+.sy-rowname { font-weight: 700; font-size: 17px; }
 /* 場次列（Session 1／2 與場次名稱）和「綜合討論」用獅尾半月 */
 .sy-sess h3.sy-srow, .sy-sess h3.sy-srow span[lang="en"], .sy-prog .sy-rowname { font-family: SymSwei, var(--sans); }
 .sy-sess dl { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); margin: 0; }
