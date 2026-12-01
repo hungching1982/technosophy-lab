@@ -71,6 +71,7 @@
 .sy-book h3 { margin: 0 0 18px; font-family: SymSwei, var(--sans); font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.35; letter-spacing: .03em; color: var(--taupe); }
 .sy-book .kv dd .nm { font-size: 20px; font-weight: 700; letter-spacing: .06em; margin-right: 14px; }
 .sy-book .kv dd .nm a { text-decoration: none; }
+.sy-book .kv dd .tr { margin-right: 14px; }
 .sy-book .kv dd .af { color: var(--ink-2); }
 .sy-book .more { margin: 18px 0 0; }
 .sy-book .rcm { display: block; }
