@@ -25,13 +25,14 @@
 - date: 2027-01-09
   type: 活動
   title: 技術思考．思考技術：《設計永續》跨域論壇
-  summary: 重磅學者跨領域與談。週六 13:30–17:30，嘉義：國立中正大學。需報名。
+  summary: 重磅學者出席與談。週六 13:30–17:30，嘉義：國立中正大學。需報名。
   link: /events/design-for-green-symposium/
   link_text: 議程與報名
+  pinned: true  # 論壇結束（2027-01-09）後拿掉，並把書訊的 pinned 加回去
   book: design-for-green
   en:
     title: "Technical Thinking, Thinking Technology: A Symposium on <i>Design for Green</i>"
-    summary: "Leading scholars across disciplines in conversation. Saturday, 13:30–17:30, Chiayi: National Chung Cheng University. Registration required. Held in Chinese."
+    summary: "Leading scholars in conversation. Saturday, 13:30–17:30, Chiayi: National Chung Cheng University. Registration required. Held in Chinese."
     link_text: Program and registration (in Chinese)
 
 - date: 2026-11-29
@@ -65,7 +66,7 @@
   summary: "國立陽明交通大學出版社，定價：420 元，ISBN: 9786267612415。"
   link: /design-for-green/
   link_text: 關於此書
-  pinned: true
+  # pinned: true  # 論壇期間暫時改由論壇消息置頂；論壇結束後恢復
   book: design-for-green
   en:
     title: "Design for Green: Ethics and Politics for Behavior-Steering Technology [in Chinese]"
