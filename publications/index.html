@@ -31,7 +31,7 @@ extra_css: /assets/css/pages.css
     <div class="cover"><img src="{{ b.cover | relative_url }}" alt="《{{ b.title }}》書封" width="420" height="597" loading="lazy"></div>
     <div>
       <span class="y">{{ b.date }}</span>
-      <h3{% if b.english %} lang="en"{% endif %}>{% if b.link %}<a href="{{ b.link | relative_url }}">{{ b.title }}</a>{% else %}{{ b.title }}{% endif %}</h3>
+      <h3{% if b.english %} lang="en"{% endif %}>{%- capture bt %}{% if b.english %}<i>{{ b.title }}</i>{% else %}{{ b.title }}{% endif %}{% endcapture %}{% if b.link %}<a href="{{ b.link | relative_url }}">{{ bt }}</a>{% else %}{{ bt }}{% endif %}</h3>
       <p>{{ b.authors }}<br>{{ b.publisher }}</p>
       {%- if b.award %}<p class="award">{{ b.award }}</p>{% endif %}
     </div>

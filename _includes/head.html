@@ -54,10 +54,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-{%- if page.lang == "en_US" %}
-{%- comment %}英文版：Noto Sans TC 會把 ’ 等標點排成全形，英文頁改用字形相同的 Source Sans 3（Noto Sans TC 的拉丁字母即源自此字型）。{% endcomment %}
+{%- comment %}英文：Noto Sans TC 會把 ’ 等標點排成全形，英文頁與中文頁裡標為英文的文字都改用字形相同的 Source Sans 3（Noto Sans TC 的拉丁字母即源自此字型）。{% endcomment %}
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-{%- endif %}
 {%- comment %}網站圖示：PNG 與 favicon.ico 給不支援 SVG 圖示的瀏覽器（部分手機瀏覽器），manifest 給 Android。{% endcomment %}
 <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48">
 <link rel="icon" href="{{ '/assets/brand/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
