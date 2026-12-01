@@ -12,7 +12,7 @@ image:
   height: 630
   alt: 技術思考．思考技術：《設計永續》跨域論壇，2027 年 1 月 9 日（六）13:30–17:30，國立中正大學行政大樓西棟聚心廳
 # 報名表單網址：拿到之後填在引號裡，按鈕就會出現
-register_url: ""
+register_url: "https://forms.gle/smZku23wN3LZvAjg8"
 ---
 {%- assign b = site.data.books | where: "id", "design-for-green-zh" | first -%}
 <section class="sy-hero" aria-labelledby="page-title">
@@ -58,15 +58,14 @@ register_url: ""
 </section>
 
 <section class="blk" aria-labelledby="book-title">
-  <div class="head"><p class="eyebrow">書籍 The Book</p><h2 id="book-title">討論書籍</h2></div>
+  <div class="head"><p class="eyebrow">書籍 The Book</p><h2 id="book-title">討論書目</h2></div>
   <div class="body sy-book">
     <h3><span class="halt">《</span>設計永續：技術干預的倫理與政治<span class="halt">》</span></h3>
     <dl class="kv course-kv">
-      <dt>作者</dt><dd><span class="nm"><a href="{{ '/people/' | relative_url }}">洪靖</a></span><span class="af">國立中正大學紫荊不分系助理教授</span></dd>
+      <dt>作者</dt><dd><span class="nm"><a href="{{ '/people/' | relative_url }}">洪靖</a></span><span class="af">中正大學紫荊不分系助理教授</span></dd>
       <dt>譯者</dt><dd>{{ b.translator }}</dd>
       <dt>出版社</dt><dd>{{ b.publisher }}</dd>
       <dt>出版日期</dt><dd>{{ b.pubdate }}</dd>
-      <dt>專文推薦</dt><dd><span class="rcm"><span class="nm" lang="en">Peter-Paul Verbeek</span><span class="af">{{ site.data.dfg.quotes[0].title }}</span></span><span class="rcm"><span class="nm">傅大為</span><span class="af">{{ site.data.dfg.quotes[1].title }}</span></span></dd>
     </dl>
     <p class="more"><a class="textlink" href="{{ '/design-for-green/' | relative_url }}">關於此書</a></p>
   </div>
@@ -116,7 +115,7 @@ register_url: ""
       <dt>時間</dt><dd>2027 年 1 月 9 日（星期六）<span class="nwb">13:30–17:30</span><br><span class="nwb">13:00 開始報到</span></dd>
       <dt>地點</dt><dd>國立中正大學 行政大樓西棟 聚心廳<br><a class="textlink" href="https://maps.app.goo.gl/gbzvD3eehfHN3eeJ6" target="_blank" rel="noopener">Google Map</a></dd>
       <dt>主辦</dt><dd>國科會人文驅動之未來社會關鍵課題研究與發展「編織農工鑲嵌的未來地景：嘉義科技產業廊帶的公正轉型與共構實踐」計畫</dd>
-      <dt>協辦</dt><dd><span class="blkline">國立中正大學紫荊不分系學士學位學程</span><span class="blkline">國科會人文驅動之未來社會關鍵課題研究與發展「建構以社會設計與創意為中心的跨域人文：行動中的科技創新、公民感知與跨域連接」計畫</span></dd>
+      <dt>協辦</dt><dd><span class="blkline">國立中正大學紫荊不分系學士學位學程</span><span class="blkline">國科會人文驅動之未來社會關鍵課題研究與發展「建構以社會設計與創意為中心的跨域人文：行動中的科技創新、公民感知與跨域連接」計畫</span><span class="blkline">台灣科技與社會研究學會</span></dd>
       <dt>報名</dt><dd>{%- if page.register_url != "" -%}<a class="textlink" href="{{ page.register_url }}" target="_blank" rel="noopener">線上報名表單</a>{%- else -%}報名表單即將公布{%- endif -%}</dd>
     </dl>
   </div>
