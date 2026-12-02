@@ -193,6 +193,8 @@ html.lb-open { overflow: hidden; }
 .resp p { margin: 0; max-width: 720px; font-size: 16px; line-height: 1.8; }
 .resp p { position: relative; padding-left: 17px; }
 .resp p::before { content: ""; position: absolute; left: 0; top: calc((1.8em - 1.25em) / 2); width: 3px; height: 1.25em; background: var(--orange); }
+.resp p a { color: inherit; font-size: inherit; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.resp p a:hover { color: var(--orange); }
 .resp footer { margin-top: 10px; padding-left: 17px; font-size: 13px; color: var(--ink-2); }
 .resp footer b { font-weight: 500; color: var(--black); }
 .resp footer span { white-space: nowrap; }
