@@ -22,7 +22,7 @@ extra_css: /assets/css/pages.css
       {%- if forloop.first and news_pinned %}<div class="pinwrap-news">{% include news-featured.html item=news_pinned %}</div>{% endif %}
       <ul class="rows">
         {%- for n in g.items %}
-        {% include news-row.html item=n %}
+        {% include news-row.html item=n anchor=true %}
         {%- endfor %}
       </ul>
     </div>

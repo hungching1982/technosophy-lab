@@ -123,6 +123,7 @@ img { display: block; max-width: 100%; height: auto; }
 .rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
 .row { position: relative; display: grid; grid-template-columns: 112px 92px minmax(0, 1fr); gap: 20px; padding: 18px 0 20px; border-bottom: 1px solid var(--hair); align-items: baseline; }
 .row time { font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; letter-spacing: .03em; }
+.row:target { background: linear-gradient(90deg, rgba(251,94,12,.08), rgba(251,94,12,0) 70%); }
 .row h3 { margin: 0; font-size: 17px; font-weight: 500; line-height: 1.6; }
 .row h3 a,
 .featured h3 a { text-decoration: none; background-image: linear-gradient(var(--orange), var(--orange)); background-size: 0 2px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .2s; }
