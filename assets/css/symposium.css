@@ -36,12 +36,13 @@
 .sy-hero .ttl { padding: clamp(40px, 5.5vw, 88px) var(--gutter) clamp(28px, 3vw, 44px); }
 .sy-hero .ttl .eyebrow { font-size: 15px; }
 /* 字級都由英文副標的字級推出：主標、中文副標分散對齊到英文的寬度 */
-.sy-lockup { --en: clamp(12px, 1.05vw, 15px); --T: calc(var(--en) * 8); width: fit-content; margin-top: 26px; }
+/* 版塊寬度固定為 4.4T（不再依英文行的寬度撐開；英文字型換過一次，寬度變了，副標就被擠到換行），主標、副標、英文都分散對齊到這個寬度 */
+.sy-lockup { --en: clamp(12px, 1.05vw, 15px); --T: calc(var(--en) * 8); width: calc(var(--T) * 4.4); margin-top: 26px; }
 .sy-hero h1 { margin: 0; font-family: SymSwei, var(--sans); font-weight: 700; font-size: var(--T); line-height: 1.12; }
 .sy-hero h1 .l, .sy-hero .sub { text-align: justify; text-align-last: justify; text-justify: inter-character; }
 .sy-hero h1 .l { display: block; }
 .sy-hero .sub { width: 0; min-width: 100%; margin: calc(var(--T) * .26) 0 0; font-family: SymSwei, var(--sans); font-weight: 500; font-size: calc(var(--en) * 3.65); line-height: 1.3; color: var(--taupe); }
-.sy-hero .en { margin: calc(var(--T) * .16) 0 0; font-size: var(--en); line-height: 1.6; color: var(--ink-2); white-space: nowrap; }
+.sy-hero .en { margin: calc(var(--T) * .16) 0 0; font-size: calc(var(--en) * 1.11); line-height: 1.6; color: var(--ink-2); white-space: nowrap; text-align: justify; text-align-last: justify; }
 
 .sy-hero .art { display: flex; align-items: center; justify-content: center; padding: clamp(32px, 4vw, 64px) var(--gutter) clamp(32px, 4vw, 64px) 0; }
 .sy-hero .art img { width: clamp(170px, 22vw, 330px); height: auto; filter: drop-shadow(-10px 18px 22px rgba(0, 0, 0, .18)); }
@@ -131,7 +132,7 @@
   .sy-hero .ttl { container-type: inline-size; }
   .sy-lockup { --T: min(calc(100cqw / 4.4), 72px); width: min(100%, calc(var(--T) * 4.4)); }
   .sy-hero .sub { font-size: calc(var(--T) * .456); }
-  .sy-hero .en { font-size: 13px; white-space: normal; margin-top: 12px; }
+  .sy-hero .en { font-size: 13px; white-space: normal; margin-top: 12px; text-align: left; text-align-last: auto; }
   .sy-hero .art { padding: 36px var(--gutter); border-top: 1px solid var(--hair); }
   .sy-hero .art img { width: min(52%, 240px); }
   .sy-facts { grid-template-columns: 1fr; }
