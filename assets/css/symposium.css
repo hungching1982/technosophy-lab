@@ -147,3 +147,31 @@
   .sy-roster li { grid-template-columns: 1fr; gap: 2px; }
   .sy-prog > li { grid-template-columns: 1fr; gap: 6px; }
 }
+
+/* ---------- 議程時間軸 ----------
+   三欄：時間｜軸線｜內容。每一項的頂端是一個刻度，時間標在刻度左邊；
+   軸線從本項刻度畫到下一項刻度。場次是粗色段，其餘是細灰線。
+   高度折衷：最小高度 = 基本高度 + 分鐘數 × 係數；內容較多的場次由內容撐開。 */
+.sy-tl { --tick: 12.5px; --tw: 58px; --ax: 40px; list-style: none; margin: 0; padding: 0; }
+.sy-tl > li { position: relative; display: grid; grid-template-columns: var(--tw) var(--ax) minmax(0, 1fr); align-items: start; min-height: calc(30px + var(--m, 0) * 1.1px); padding-bottom: 14px; }
+.sy-tl > li > .tm { grid-column: 1; font-size: 14px; line-height: 25px; font-weight: 700; color: var(--black); font-variant-numeric: tabular-nums; letter-spacing: .02em; white-space: nowrap; }
+.sy-tl > li > .what, .sy-tl > li > .sy-sess { grid-column: 3; }
+.sy-tl .what { font-size: 16px; line-height: 25px; }
+.sy-tl .minor .what { color: var(--ink-2); font-size: 15px; }
+/* 軸線：從本項刻度到下一項刻度 */
+.sy-tl > li::before { content: ""; position: absolute; left: calc(var(--tw) + var(--ax) / 2 - 1px); top: var(--tick); bottom: calc(var(--tick) * -1); width: 2px; background: var(--line); }
+.sy-tl > li.session::before, .sy-tl > li.closing::before { left: calc(var(--tw) + var(--ax) / 2 - 3px); width: 6px; }
+.sy-tl > li.s1::before { background: var(--blue); }
+.sy-tl > li.s2::before { background: var(--choc); }
+.sy-tl > li.closing::before { background: var(--taupe); }
+/* 刻度 */
+/* 刻度：以軸線為中心、寬 16px */
+.sy-tl > li::after { content: ""; position: absolute; left: calc(var(--tw) + var(--ax) / 2 - 8px); width: 16px; top: calc(var(--tick) - 1px); height: 2px; background: var(--black); }
+.sy-tl > li.end { min-height: 0; padding-bottom: 0; }
+.sy-tl > li.end::before { display: none; }
+.sy-tl .sy-sess { padding-bottom: 10px; }
+@media (max-width: 760px) {
+  .sy-tl { --tw: 48px; --ax: 34px; }
+  .sy-tl > li > .tm { font-size: 13px; }
+  .sy-tl .sy-sess dl { grid-template-columns: 3.4em minmax(0, 1fr); }
+}

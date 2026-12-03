@@ -80,11 +80,11 @@ register_url: "https://forms.gle/smZku23wN3LZvAjg8"
 <section class="blk" aria-labelledby="prog-title">
   <div class="head"><p class="eyebrow">議程 Program</p><h2 id="prog-title">當日議程</h2></div>
   <div class="body">
-    <ol class="sy-prog">
-      <li class="minor"><span class="tm">13:00–13:30</span><span class="what">報到／入座</span></li>
-      <li><span class="tm">13:30–13:40</span><span class="what">開場</span></li>
-      <li class="session">
-        <span class="tm">13:40–15:10</span>
+    {%- comment -%} 時間軸：時間標在刻度（分界點）上；--m 是這一段的分鐘數，用來給最小高度（折衷比例），場次的高度由內容決定 {%- endcomment %}
+    <ol class="sy-tl">
+      <li class="minor" style="--m:30"><time class="tm">13:00</time><span class="what">報到／入座</span></li>
+      <li class="minor" style="--m:10"><time class="tm">13:30</time><span class="what">開場</span></li>
+      <li class="session s1" style="--m:90"><time class="tm">13:40</time>
         <div class="sy-sess">
           <h3 class="sy-srow"><span lang="en">Session 1</span><span class="c-blue">從設計到行為</span></h3>
           <dl>
@@ -95,9 +95,8 @@ register_url: "https://forms.gle/smZku23wN3LZvAjg8"
           </dl>
         </div>
       </li>
-      <li class="minor"><span class="tm">15:10–15:30</span><span class="what">小憩／點心</span></li>
-      <li class="session">
-        <span class="tm">15:30–17:00</span>
+      <li class="minor" style="--m:20"><time class="tm">15:10</time><span class="what">小憩／點心</span></li>
+      <li class="session s2" style="--m:90"><time class="tm">15:30</time>
         <div class="sy-sess">
           <h3 class="sy-srow"><span lang="en">Session 2</span><span class="c-choc">從技術到政治</span></h3>
           <dl>
@@ -108,8 +107,9 @@ register_url: "https://forms.gle/smZku23wN3LZvAjg8"
           </dl>
         </div>
       </li>
-      <li class="minor"><span class="tm">17:00–17:10</span><span class="what">小憩／飲料</span></li>
-      <li><span class="tm">17:10–17:30</span><span class="what"><span class="c-taupe sy-rowname">綜合討論</span></span></li>
+      <li class="minor" style="--m:10"><time class="tm">17:00</time><span class="what">小憩／飲料</span></li>
+      <li class="closing" style="--m:20"><time class="tm">17:10</time><span class="what"><span class="c-taupe sy-rowname">綜合討論</span></span></li>
+      <li class="end" aria-hidden="true"><time class="tm">17:30</time></li>
     </ol>
   </div>
 </section>
