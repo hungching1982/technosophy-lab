@@ -74,6 +74,12 @@
 .sy-book .kv dd .nm a { text-decoration: none; }
 .sy-book .kv dd .tr { margin-right: 14px; }
 .sy-book .kv dd .af { color: var(--ink-2); }
+/* 作者、譯者：姓名與身分分兩欄，身分換行時對齊身分開頭 */
+.sy-book .kv dd.pair { display: flex; align-items: baseline; }
+.sy-book .kv dd.pair > .nm, .sy-book .kv dd.pair > .tr { flex: none; }
+.sy-book .kv dd.pair > .af { flex: 1 1 auto; min-width: 0; }
+/* 身分只在詞與詞之間換行，避免「助理教／授」這種斷法 */
+.sy-book .kv dd.pair .nw { white-space: nowrap; }
 .sy-book .more { margin: 18px 0 0; }
 .sy-book .rcm { display: block; }
 .sy-book .rcm + .rcm { margin-top: 8px; }
@@ -88,8 +94,9 @@
 .sy-roster li:last-child { border-bottom: 0; padding-bottom: 0; }
 .sy-roster li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .sy-roster .nm { color: var(--blue); font-size: 19px; font-weight: 700; letter-spacing: .06em; white-space: nowrap; }
-.sy-roster .af { font-size: 15px; line-height: 1.6; }
-.sy-roster .af .sc { font-weight: 500; margin-right: 10px; }
+/* 學校與職稱分兩欄：職稱換行時對齊職稱開頭，不回到學校（或姓名）底下 */
+.sy-roster .af { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-items: baseline; font-size: 15px; line-height: 1.6; }
+.sy-roster .af .sc { font-weight: 500; white-space: nowrap; }
 .sy-roster .af .tt { color: var(--ink-2); }
 /* 任務標籤：接在身分最後，與最後兩個字綁在一起，不會單獨換行 */
 .sy-roster .af .nw { white-space: nowrap; }
