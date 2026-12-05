@@ -175,4 +175,6 @@
   .sy-tl { --tw: 50px; --ax: 26px; --gap: 18px; }
   .sy-tl > li > .tm { font-size: 13px; }
   .sy-tl .sy-sess dl { grid-template-columns: 3.4em minmax(0, 1fr); }
+  /* 書目的「出席」標籤：手機上固定獨立一行，與身分文字左側對齊 */
+  .sy-book .kv dd .role { display: block; width: fit-content; margin: 6px 0 0; }
 }
