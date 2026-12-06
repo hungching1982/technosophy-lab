@@ -13,7 +13,7 @@ image:
   alt: 技術思考．思考技術：《設計永續》跨域論壇，2027 年 1 月 9 日（六）13:30–17:30，國立中正大學行政大樓西棟聚心廳
 # 報名表單網址：拿到之後填在引號裡，按鈕就會出現
 register_url: "https://forms.gle/smZku23wN3LZvAjg8"
-# 報名說明：開頭「我要報名」按鈕下方與活動資訊「報名」欄共用
+# 報名說明：只放在活動資訊的「報名」欄（開頭不放，以免報名欄被撐高）
 # 以 <span class="nw"> 分段，換行只發生在段與段之間
 register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">報名至 12/30（三）或額滿為止；</span><span class="nw">建議事先閱讀此書。</span>'
 ---
@@ -34,7 +34,6 @@ register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">�
     <div class="act"><span class="lb">報名</span>
       {%- if page.register_url != "" %}
       <a class="btn sy-btn" href="{{ page.register_url }}" target="_blank" rel="noopener">我要報名 <span class="arrow" aria-hidden="true">→</span></a>
-      <p class="sm sy-regnote">{{ page.register_note }}</p>
       {%- else %}
       <span class="sy-pending">報名表單即將公布</span>
       {%- endif %}

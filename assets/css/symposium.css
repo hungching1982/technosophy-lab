@@ -64,7 +64,6 @@
 .sy-facts .dbox .big { text-align: justify; text-align-last: justify; text-justify: inter-character; }
 .sy-facts .dbox .sm { display: flex; justify-content: space-between; gap: 6px; font-size: max(13px, calc(var(--fs) * .66)); }
 .sy-facts .act { display: flex; flex-direction: column; align-items: flex-start; }
-.sy-facts .act .sy-regnote { margin-top: 12px; line-height: 1.6; }
 .sy-regnote .nw { white-space: nowrap; }
 .sy-info .sy-regnote, dd .sy-regnote { display: inline-block; margin-top: 6px; font-size: 15px; color: var(--ink-2); }
 .sy-btn { background: var(--blue); }
