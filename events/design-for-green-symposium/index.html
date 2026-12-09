@@ -15,7 +15,7 @@ image:
 register_url: "https://forms.gle/smZku23wN3LZvAjg8"
 # 報名說明：只放在活動資訊的「報名」欄（開頭不放，以免報名欄被撐高）
 # 以 <span class="nw"> 分段，換行只發生在段與段之間
-register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">報名至 12/30（三）或額滿為止；</span><span class="nw">建議事先閱讀此書。</span>'
+register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">報名至 12/30（三）或額滿為止；</span><span class="nw">建議事先閱讀<a class="textlink" href="/design-for-green/#buy">此書</a>。</span>'
 ---
 {%- assign b = site.data.books | where: "id", "design-for-green-zh" | first -%}
 <section class="sy-hero" aria-labelledby="page-title">
@@ -69,14 +69,17 @@ register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">�
 <section class="blk" aria-labelledby="book-title">
   <div class="head"><p class="eyebrow">書目 The Book</p><h2 id="book-title">討論書目</h2></div>
   <div class="body sy-book">
-    <h3><span class="halt">《</span>設計永續：技術干預的倫理與政治<span class="halt">》</span></h3>
+    <a class="cov" href="{{ '/design-for-green/' | relative_url }}" aria-hidden="true" tabindex="-1"><img src="{{ '/assets/img/book/dfg_3d.webp' | relative_url }}" alt="" width="438" height="640" loading="lazy"></a>
+    <div class="info">
+    <h3><a href="{{ '/design-for-green/' | relative_url }}" data-noarrow><span class="halt">《</span>設計永續：技術干預的倫理與政治<span class="halt">》</span></a></h3>
     <dl class="kv course-kv">
       <dt>作者</dt><dd class="pair"><span class="nm"><a href="{{ '/people/' | relative_url }}">洪靖</a></span><span class="af"><span class="nw">中正大學</span><span class="nw">紫荊不分系</span><span class="nw">助理教授</span></span></dd>
       <dt>譯者</dt><dd class="pair"><span class="tr">{{ b.translator }}</span><span class="af"><span class="nw">陽明交通大學</span><span class="nw">科技與社會研究所碩士</span><span class="role">出席</span></span></dd>
       <dt>出版社</dt><dd>{{ b.publisher | remove_first: "國立" }}</dd>
       <dt>出版日期</dt><dd>{{ b.pubdate }}</dd>
     </dl>
-    <p class="more"><a class="textlink" href="{{ '/design-for-green/' | relative_url }}">關於此書</a></p>
+    <p class="more"><a class="sy-go" href="{{ '/design-for-green/' | relative_url }}">認識這本書 <span class="arrow" aria-hidden="true">→</span></a><a class="sy-go" href="{{ '/design-for-green/#buy' | relative_url }}">購書資訊 <span class="arrow" aria-hidden="true">→</span></a></p>
+    </div>
   </div>
 </section>
 
