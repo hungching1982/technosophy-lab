@@ -36,6 +36,9 @@
   - name: 誠品
     url: https://www.eslite.com/product/10012107272683234325002
     discount: 9 折
+  - name: 讀冊生活
+    url: https://www.taaze.tw/products/11101102128.html
+    discount: 95 折
   - name: 金石堂
     url: https://www.kingstone.com.tw/basic/2014010003065
   - name: 五南文化
