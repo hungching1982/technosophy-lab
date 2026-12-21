@@ -1,6 +1,6 @@
 ---
 title: 技術思考．思考技術：《設計永續》跨域論壇
-description: 2027 年 1 月 9 日（六）13:30–17:30，國立中正大學行政大樓西棟聚心廳。兩場與談與綜合討論，需報名。
+description: 2027 年 1 月 9 日（六）13:30–17:30，國立中正大學行政大樓西棟聚心廳。兩場與談與綜合討論，報名已額滿。
 layout: default
 body_class: sym
 extra_css: /assets/css/pages.css
@@ -15,6 +15,8 @@ image:
 register_url: "https://forms.gle/smZku23wN3LZvAjg8"
 # 報名說明：只放在活動資訊的「報名」欄（開頭不放，以免報名欄被撐高）
 # 以 <span class="nw"> 分段，換行只發生在段與段之間
+# 報名額滿：設為 true 時，開頭按鈕與活動資訊的「報名」欄都改成「報名額滿」
+register_closed: true
 register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">報名至 12/30（三）或額滿為止；</span><span class="nw">建議事先閱讀<a class="textlink" href="/design-for-green/">此書</a>。</span>'
 ---
 {%- assign b = site.data.books | where: "id", "design-for-green-zh" | first -%}
@@ -32,7 +34,9 @@ register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">�
     <div class="date"><span class="lb">日期</span><div class="dbox"><p class="big">2027.01.09</p><p class="sm"><span>週六</span><span>13:30–17:30</span></p></div></div>
     <div class="place"><span class="lb">地點</span><p class="big">國立中正大學 行政大樓西棟 聚心廳</p><p class="sm">嘉義縣民雄鄉大學路一段 168 號　<a class="textlink" href="https://maps.app.goo.gl/gbzvD3eehfHN3eeJ6" target="_blank" rel="noopener">Google Map</a></p></div>
     <div class="act"><span class="lb">報名</span>
-      {%- if page.register_url != "" %}
+      {%- if page.register_closed %}
+      <span class="sy-pending sy-full">報名額滿</span>
+      {%- elsif page.register_url != "" %}
       <a class="btn sy-btn" href="{{ page.register_url }}" target="_blank" rel="noopener">我要報名 <span class="arrow" aria-hidden="true">→</span></a>
       {%- else %}
       <span class="sy-pending">報名表單即將公布</span>
@@ -128,7 +132,7 @@ register_note: '<span class="nw">名額 10–15 位，</span><span class="nw">�
       <dt>地點</dt><dd>國立中正大學 行政大樓西棟 聚心廳<br><a class="textlink" href="https://maps.app.goo.gl/gbzvD3eehfHN3eeJ6" target="_blank" rel="noopener">Google Map</a></dd>
       <dt>主辦</dt><dd>國科會「編織農工鑲嵌的未來地景：嘉義科技產業廊帶的公正轉型與共構實踐」計畫（人文驅動之未來社會關鍵課題研究與發展計畫）</dd>
       <dt>協辦</dt><dd><span class="blkline">中正大學紫荊不分系學士學位學程</span><span class="blkline">國科會「建構以社會設計與創意為中心的跨域人文：行動中的科技創新、公民感知與跨域連接」計畫（人文驅動之未來社會關鍵課題研究與發展計畫）</span><span class="blkline">台灣科技與社會研究（STS）學會</span></dd>
-      <dt>報名</dt><dd>{%- if page.register_url != "" -%}<a class="textlink" href="{{ page.register_url }}" target="_blank" rel="noopener">報名表單</a><br><span class="sy-regnote">{{ page.register_note }}</span>{%- else -%}報名表單即將公布{%- endif -%}</dd>
+      <dt>報名</dt><dd>{%- if page.register_closed -%}報名額滿{%- elsif page.register_url != "" -%}<a class="textlink" href="{{ page.register_url }}" target="_blank" rel="noopener">報名表單</a><br><span class="sy-regnote">{{ page.register_note }}</span>{%- else -%}報名表單即將公布{%- endif -%}</dd>
     </dl>
   </div>
 </section>

@@ -71,6 +71,7 @@
 .sy-btn:hover { background: #002e63; }
 .sy-pending { display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--dust); font-size: 14px; font-weight: 500; }
 .sy-pending::before { content: ""; width: 8px; height: 8px; background: var(--blue); }
+.sy-full::before { background: var(--choc); }
 
 /* ---------- 關於此書 ---------- */
 .sy-book h3 { margin: 0 0 18px; font-family: SymSwei, var(--sans); font-weight: 700; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.35; letter-spacing: .03em; color: var(--taupe); }
